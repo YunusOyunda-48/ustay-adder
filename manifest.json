@@ -713,6 +713,50 @@
       "onlineUrl": "https://raw.githubusercontent.com/YunusOyunda-48/ustay-adder/main/packages/The_Planet_Crafter/The_Planet_Crafter_online.zip",
       "bypassUrl": "",
       "bypassNote": ""
+    },
+    {
+      "id": "Safari-TV",
+      "title": "Safari-TV",
+      "appId": "5118500",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5118500/68d7fe915c75e46139eef94133ac2ca5e2666f7f/header.jpg?t=1796684292",
+      "isNsfw": false,
+      "modUrl": "https://raw.githubusercontent.com/YunusOyunda-48/ustay-adder/main/packages/Safari-TV/Safari-TV_mod.zip",
+      "onlineUrl": "https://raw.githubusercontent.com/YunusOyunda-48/ustay-adder/main/packages/Safari-TV/Safari-TV_online.zip",
+      "bypassUrl": "",
+      "bypassNote": ""
+    },
+    {
+      "id": "Carry_On_Together",
+      "title": "Carry On Together",
+      "appId": "4776500",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4776500/dd821e9b25b83d4ec004b75c8933191b725578f8/header.jpg?t=1796510180",
+      "isNsfw": false,
+      "modUrl": "https://raw.githubusercontent.com/YunusOyunda-48/ustay-adder/main/packages/Carry_On_Together/Carry_On_Together_mod.zip",
+      "onlineUrl": "",
+      "bypassUrl": "",
+      "bypassNote": ""
+    },
+    {
+      "id": "Dub_Night_Live",
+      "title": "Dub Night Live",
+      "appId": "5099290",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/3e685d2a2a8486df03dd001edf581a792597ff5a/header.jpg?t=1796820557",
+      "isNsfw": false,
+      "modUrl": "https://raw.githubusercontent.com/YunusOyunda-48/ustay-adder/main/packages/Dub_Night_Live/Dub_Night_Live_mod.zip",
+      "onlineUrl": "",
+      "bypassUrl": "",
+      "bypassNote": ""
+    },
+    {
+      "id": "Worst_Class_Ever",
+      "title": "Worst Class Ever",
+      "appId": "5175310",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5175310/a53c176293212f69941c443bf595238853135ae3/header.jpg?t=1795427758",
+      "isNsfw": false,
+      "modUrl": "https://raw.githubusercontent.com/YunusOyunda-48/ustay-adder/main/packages/Worst_Class_Ever/Worst_Class_Ever_mod.zip",
+      "onlineUrl": "https://raw.githubusercontent.com/YunusOyunda-48/ustay-adder/main/packages/Worst_Class_Ever/Worst_Class_Ever_online.zip",
+      "bypassUrl": "",
+      "bypassNote": ""
     }
   ]
 }
