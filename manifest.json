@@ -768,6 +768,17 @@
       "onlineUrl": "",
       "bypassUrl": "",
       "bypassNote": ""
+    },
+    {
+      "id": "Doki_Doki_Literature_Club_Plus",
+      "title": "Doki Doki Literature Club Plus!",
+      "appId": "1388880",
+      "imageUrl": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388880/2918402fa9090ab9ab944af2469d47d670007387/header.jpg?t=1769459840",
+      "isNsfw": false,
+      "modUrl": "https://raw.githubusercontent.com/YunusOyunda-48/ustay-adder/main/packages/Doki_Doki_Literature_Club_Plus/Doki_Doki_Literature_Club_Plus_mod.zip",
+      "onlineUrl": "",
+      "bypassUrl": "",
+      "bypassNote": ""
     }
   ]
 }
